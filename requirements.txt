@@ -4,6 +4,7 @@ backports.entry-points-selectable==1.1.0
 black==21.9b0
 cfgv==3.3.1
 click==8.0.3
+cron-descriptor>=2.0.0
 croniter==1.0.15
 distlib==0.3.3
 fastapi==0.68.2
@@ -18,6 +19,7 @@ nodeenv==1.6.0
 pathspec==0.9.0
 platformdirs==2.4.0
 pre-commit==2.15.0
+psutil==5.8.0
 pydantic==1.8.2
 python-crontab==2.5.1
 python-dateutil==2.8.2

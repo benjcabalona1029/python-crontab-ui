@@ -1,7 +1,21 @@
 {% extends "layout.html" %}
 {% block content %}
-    <script type="module" src="{{ url_for('static', path='main.js') }}"></script>
-    <h1>Log</h1>
-    <pre><code>{{ job.log }}</code></pre>
-    <br>
+<script src="{{ url_for('static', path='main.js') }}"></script>
+<h1>Logs - {{ job.name }}</h1>
+<div class="ui segment">
+    <h3>Command</h3>
+    <pre><code class="bash">{{ job.command }}</code></pre>
+</div>
+<div class="ui segment">
+    <h3>Schedule</h3>
+    <pre><code class="bash">{{ job.schedule }}</code></pre>
+</div>
+<div class="ui segment">
+    <h3>Output</h3>
+    <pre><code id="log-output">{{ log_content }}</code></pre>
+</div>
+<a href="/" class="ui button">← Back to Jobs</a>
+<button class="ui blue button" id="refresh-logs" data-job-id="{{ job.id }}">🔄 Refresh Logs</button>
+<button class="ui red button" id="clear-logs" data-job-id="{{ job.id }}">🗑️ Clear Logs</button>
+<br><br>
 {% endblock %}
